@@ -1,0 +1,20 @@
+File Path | Broken URL | HTTP Error Code
+--- | --- | ---
+`./CONTRIBUTING.md` | `https://opensource.google/conduct/` | 404
+`./CONTRIBUTING.md` | `https://help.github.com/articles/about-pull-requests/` | 404
+`./README.md` | `https://arxiv.org/abs/2203.12533` | 404
+`./CHANGELOG.md` | `https://github.com/marketplace/actions/pypi-github-auto-release` | 404
+`./CHANGELOG.md` | `https://github.com/google-research/my_project/compare/v1.0.0...v2.0.0` | 404
+`pathwaysutils/sidecar/README.md` | `https://github.com/google/pathways-job)` | 404
+`pathwaysutils/sidecar/README.md` | `https://us-python.pkg.dev/ml-oss-artifacts-published/jax-public-nightly-artifacts-registry/simple/` | 404
+`pathwaysutils/sidecar/README.md` | `https://docs.docker.com/engine/install/)` | 404
+`pathwaysutils/sidecar/README.md` | `https://github.com/google/pathways-job/blob/main/config/samples/colocated_python_example_pathwaysjob.yaml).` | 404
+`pathwaysutils/sidecar/README.md` | `https://cloud.google.com/storage/docs/creating-buckets).` | 404
+`pathwaysutils/sidecar/README.md` | `https://cloud.google.com/sdk/docs/install).` | 404
+`pathwaysutils/sidecar/README.md` | `https://cloud.google.com/artifact-registry/docs/repositories/create-repos)` | 404
+`pathwaysutils/profiling.py` | `http://{host}:{port}` | Timeout
+`pathwaysutils/test/profiling_test.py` | `http://127.0.0.1:{port}/profiling` | Timeout
+`pathwaysutils/test/profiling_test.py` | `http://127.0.0.1:8000/profiling` | Timeout
+`pathwaysutils/test/profiling_test.py` | `http://{host}:8000/profiling` | Timeout
+`.git/hooks/fsmonitor-watchman.sample` | `https://facebook.github.io/watchman/)` | 404
+`.github/workflows/test.yml` | `https://us-python.pkg.dev/ml-oss-artifacts-published/jax/simple/` | 404

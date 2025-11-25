@@ -7,7 +7,7 @@ Changelog follow the https://keepachangelog.com/ standard (at least the headers)
 This allow to:
 
 * auto-parsing release notes during the automated releases from github-action:
-  https://github.com/marketplace/actions/pypi-github-auto-release
+  https://github.com/actions/pypi-publish
 * Have clickable headers in the rendered markdown
 
 To release a new version (e.g. from `1.0.0` -> `2.0.0`):
@@ -16,7 +16,7 @@ To release a new version (e.g. from `1.0.0` -> `2.0.0`):
   `[Unreleased]` notes.
 * At the end of the file:
   * Define the new link url:
-  `[2.0.0]: https://github.com/google-research/my_project/compare/v1.0.0...v2.0.0`
+  `[2.0.0]: https://github.com/AI-Hypercomputer/pathways-utils/compare/v1.0.0...v2.0.0`
   * Update the `[Unreleased]` url: `v1.0.0...HEAD` -> `v2.0.0...HEAD`
 
 -->

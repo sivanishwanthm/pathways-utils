@@ -164,7 +164,7 @@ export JAX_VERSION=0.5.3
 docker build --build-arg JAX_VERSION=${JAX_VERSION} -t ${LOCAL_IMAGE_NAME} .
 ```
 
-Now you can upload the image to Google Artifact Registry. If you do not have an Artifact Registry repository, please follow the instructions [here](https://cloud.google.com/artifact-registry/docs/repositories/create-repos) to create one.
+Now you can upload the image to Google Artifact Registry. If you do not have an Artifact Registry repository, please follow the instructions [here](https://cloud.google.com/artifact-registry/docs/repositories/create-repos/) to create one.
 
 ```bash
 export REGION=us  # Your Region
@@ -218,7 +218,7 @@ spec:
           - -c
           - |
             pip install --upgrade pip
-            pip install -U --pre jax jaxlib --extra-index-url https://us-python.pkg.dev/ml-oss-artifacts-published/jax-public-nightly-artifacts-registry/simple/
+            pip install -U --pre jax jaxlib --extra-index-url https://storage.googleapis.com/jax-releases/jax_nightly_releases.html
             pip install pathwaysutils
             python -c "import jax; import pathwaysutils; print(\"Number of JAX devices is\", len(jax.devices()))"
 ```
